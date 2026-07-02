@@ -69,7 +69,7 @@ function AppShell() {
 
         <section className="flex-1">
           {view === 'goals' ? (
-            <GoalsPage onSettings={() => setView('settings')} />
+            <GoalsPage />
           ) : (
             <SettingsPage onBack={() => setView('goals')} />
           )}
